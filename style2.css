@@ -1,0 +1,41 @@
+body {
+  background-color: purple;
+  color: white;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+a {
+  color: chocolate;
+  font-weight: bold;
+}
+
+.p1 {
+  color: blue;
+  text-decoration: underline;
+}
+
+.p2 {
+  font-weight: bold;
+}
+
+.p3 {
+  color: white;
+}
+
+.last-sentence {
+  color: green;
+  font-weight: normal; /* щоб не було конфлікту зі стилями */
+}
+
+img.left {
+  float: left;
+  margin: 10px;
+  width: 200px;
+}
+
+img.right {
+  float: right;
+  margin: 10px;
+  width: 200px;
+}
